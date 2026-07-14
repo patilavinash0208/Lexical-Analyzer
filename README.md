@@ -4,7 +4,6 @@
 
 ![Language](https://img.shields.io/badge/Language-C-blue.svg)
 ![Platform](https://img.shields.io/badge/Platform-Cross--platform-lightgrey.svg)
-![Build](https://img.shields.io/badge/Build-Makefile-orange.svg)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)
 
 ---
@@ -73,7 +72,6 @@ The analyzer classifies input into the following categories:
 - 🔍 Lexical Analysis
 - 📘 Compiler Fundamentals
 - 💻 Command Line Arguments
-- 🧰 Makefiles
 
 ---
 
